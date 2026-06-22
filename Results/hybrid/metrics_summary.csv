@@ -1,0 +1,4 @@
+scenario,method,rmse,final_error_norm,max_post_fault_error_norm,detection_delay,estimation_delay,online_update_count,total_policy_computations
+hybrid,ACD_OTC,0.225600359,0.3270007621,0.3270007621,NaN,NaN,0,1
+hybrid,ACD_FTC,0.04415687005,0.0002785530655,0.1395107626,2,21,0,1
+hybrid,EACD_FTC,0.03670430182,8.975661935e-05,0.1394760611,2,22,10,11

@@ -1,0 +1,4 @@
+scenario,method,rmse,final_error_norm,max_post_fault_error_norm,detection_delay,estimation_delay,online_update_count,total_policy_computations
+pure_additive,ACD_OTC,0.1278713411,0.1264609717,0.1609936681,NaN,NaN,0,1
+pure_additive,ACD_FTC,0.03109362051,8.242256802e-05,0.1457953879,2,5,0,1
+pure_additive,EACD_FTC,0.03112944213,7.57339589e-05,0.1457953879,2,5,2,3
